@@ -104,3 +104,4 @@ Or double-click `run_daily.bat`.
 | [Day 048](day048/) | 2026-11-16 | Algorithms & Data Structures | Trie (Prefix Tree) for Fast Autocomplete | 🟡 Scaffolded |
 | [Day 049](day049/) | 2026-11-17 | GS1 / Barcode Utilities | EAN-13 & UPC-A Check Digit Calculator | 🟡 Scaffolded |
 | [Day 050](day050/) | 2026-11-18 | OOP Practice | Bank Account & Transaction Engine (OOP) | 🟡 Scaffolded |
+| [Day 051](day051/) | 2026-11-22 | GS1 / Barcode Utilities | GS1 Application Identifier (AI) Barcode Parser | 🟡 Scaffolded |
