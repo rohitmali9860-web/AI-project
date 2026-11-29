@@ -106,3 +106,4 @@ Or double-click `run_daily.bat`.
 | [Day 050](day050/) | 2026-11-18 | OOP Practice | Bank Account & Transaction Engine (OOP) | 🟡 Scaffolded |
 | [Day 051](day051/) | 2026-11-22 | GS1 / Barcode Utilities | GS1 Application Identifier (AI) Barcode Parser | 🟡 Scaffolded |
 | [Day 052](day052/) | 2026-11-24 | Flask Mini-Features | Flask Auth & Sliding-Window Rate Limiter Decorators | 🟡 Scaffolded |
+| [Day 053](day053/) | 2026-11-29 | File & Data Handling | Atomic Safe File Writer & Backup Manager | 🟡 Scaffolded |
