@@ -107,3 +107,4 @@ Or double-click `run_daily.bat`.
 | [Day 051](day051/) | 2026-11-22 | GS1 / Barcode Utilities | GS1 Application Identifier (AI) Barcode Parser | 🟡 Scaffolded |
 | [Day 052](day052/) | 2026-11-24 | Flask Mini-Features | Flask Auth & Sliding-Window Rate Limiter Decorators | 🟡 Scaffolded |
 | [Day 053](day053/) | 2026-11-29 | File & Data Handling | Atomic Safe File Writer & Backup Manager | 🟡 Scaffolded |
+| [Day 054](day054/) | 2026-11-30 | Algorithms & Data Structures | LRU (Least Recently Used) Cache Implementation | 🟡 Scaffolded |
