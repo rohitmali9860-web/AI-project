@@ -111,3 +111,4 @@ Or double-click `run_daily.bat`.
 | [Day 055](day055/) | 2026-12-02 | GS1 / Barcode Utilities | Code 128 Modulo-103 Checksum Calculator | 🟡 Scaffolded |
 | [Day 056](day056/) | 2026-12-03 | Algorithms & Data Structures | Trie (Prefix Tree) for Fast Autocomplete | 🟡 Scaffolded |
 | [Day 057](day057/) | 2026-12-04 | GS1 / Barcode Utilities | EAN-13 & UPC-A Check Digit Calculator | 🟡 Scaffolded |
+| [Day 058](day058/) | 2026-12-05 | OOP Practice | Bank Account & Transaction Engine (OOP) | 🟡 Scaffolded |
