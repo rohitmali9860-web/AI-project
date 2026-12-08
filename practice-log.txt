@@ -1769,3 +1769,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:36] [INFO] Extended-step 21/40: feat(day061): add custom AtomicWriteError and BackupIntegrityError
 [2026-12-08 22:09:36] [INFO] Extended-step 22/40: test(day061): add unit test for clean atomic create on new file
 [2026-12-08 22:09:37] [INFO] Extended-step 23/40: test(day061): add unit test for atomic overwrite preserving existing data on error
+[2026-12-08 22:09:37] [INFO] Extended-step 24/40: test(day061): add simulated mid-write exception test ensuring no partial file
