@@ -1775,3 +1775,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:37] [INFO] Extended-step 27/40: test(day061): add retention pruning tests when exceeding max_backups
 [2026-12-08 22:09:37] [INFO] Extended-step 28/40: test(day061): add binary payload atomic write and checksum verification tests
 [2026-12-08 22:09:38] [INFO] Extended-step 29/40: test(day061): add rollback and recovery verification tests
+[2026-12-08 22:09:38] [INFO] Extended-step 30/40: test(day061): add UTF-8 unicode and newline preservation edge case tests
