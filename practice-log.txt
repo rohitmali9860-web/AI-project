@@ -1756,3 +1756,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:34] [INFO] Extended-step 8/40: feat(day061): implement same-directory temp file creation helper
 [2026-12-08 22:09:34] [INFO] Extended-step 9/40: feat(day061): implement flush and os.fsync durability guard
 [2026-12-08 22:09:34] [INFO] Extended-step 10/40: feat(day061): implement atomic os.replace target swap
+[2026-12-08 22:09:34] [INFO] Extended-step 11/40: feat(day061): add automatic temp file cleanup on write failure
