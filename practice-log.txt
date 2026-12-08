@@ -1747,3 +1747,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:07:39] [INFO] [SUCCESS] Pushed Day 061 (Dark Green tier) to origin/main successfully.
 [2026-12-08 22:07:39] [INFO] === Completed Daily Python Practice Run for Day 061 ===
 [2026-12-08 22:09:32] [INFO] Extended-step 1/40: docs(day061): add atomic write-and-rename architecture overview
+[2026-12-08 22:09:32] [INFO] Extended-step 2/40: docs(day061): document crash-safety guarantees and fsync semantics
