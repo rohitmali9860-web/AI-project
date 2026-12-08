@@ -1773,3 +1773,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:37] [INFO] Extended-step 25/40: test(day061): verify temp files are removed after failed write
 [2026-12-08 22:09:37] [INFO] Extended-step 26/40: test(day061): add unit tests for backup creation and ordering
 [2026-12-08 22:09:37] [INFO] Extended-step 27/40: test(day061): add retention pruning tests when exceeding max_backups
+[2026-12-08 22:09:37] [INFO] Extended-step 28/40: test(day061): add binary payload atomic write and checksum verification tests
