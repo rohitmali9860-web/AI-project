@@ -1750,3 +1750,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:32] [INFO] Extended-step 2/40: docs(day061): document crash-safety guarantees and fsync semantics
 [2026-12-08 22:09:33] [INFO] Extended-step 3/40: docs(day061): add Windows vs POSIX os.replace behavior notes
 [2026-12-08 22:09:33] [INFO] Extended-step 4/40: docs(day061): document rolling backup naming and retention policies
+[2026-12-08 22:09:33] [INFO] Extended-step 5/40: scaffold(day061): define BackupConfig dataclass and default constants
