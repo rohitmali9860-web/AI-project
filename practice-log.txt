@@ -1765,3 +1765,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:35] [INFO] Extended-step 17/40: feat(day061): add SHA-256 checksum verification for written payloads
 [2026-12-08 22:09:36] [INFO] Extended-step 18/40: feat(day061): implement rollback-to-latest-backup recovery method
 [2026-12-08 22:09:36] [INFO] Extended-step 19/40: feat(day061): add restore_backup_by_name utility
+[2026-12-08 22:09:36] [INFO] Extended-step 20/40: feat(day061): add list_backups sorted by newest timestamp
