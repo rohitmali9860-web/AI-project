@@ -1779,3 +1779,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:38] [INFO] Extended-step 31/40: test(day061): add missing parent directory handling tests
 [2026-12-08 22:09:38] [INFO] Extended-step 32/40: perf(day061): optimize chunked streaming copy for large backup files
 [2026-12-08 22:09:38] [INFO] Extended-step 33/40: perf(day061): avoid redundant stat calls during backup rotation
+[2026-12-08 22:09:39] [INFO] Extended-step 34/40: refactor(day061): extract temp file lifecycle into internal helper
