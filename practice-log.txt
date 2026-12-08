@@ -1761,3 +1761,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-08 22:09:35] [INFO] Extended-step 13/40: feat(day061): implement max_backups pruning rotation logic
 [2026-12-08 22:09:35] [INFO] Extended-step 14/40: feat(day061): add context manager interface for atomic text writes
 [2026-12-08 22:09:35] [INFO] Extended-step 15/40: feat(day061): add binary mode atomic write support
+[2026-12-08 22:09:35] [INFO] Extended-step 16/40: feat(day061): preserve original file permissions on atomic replace
