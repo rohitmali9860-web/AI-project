@@ -1833,3 +1833,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:00] [INFO] Mega-step 18/65: feat(day062): implement internal _move_to_front recency promotion
 [2026-12-14 23:39:00] [INFO] Mega-step 19/65: feat(day062): implement internal _evict_lru tail removal helper
 [2026-12-14 23:39:00] [INFO] Mega-step 20/65: feat(day062): implement get(key) with O(1) lookup and promotion
+[2026-12-14 23:39:01] [INFO] Mega-step 21/65: feat(day062): implement put(key, value) with update and capacity eviction
