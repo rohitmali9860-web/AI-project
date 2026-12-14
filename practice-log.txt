@@ -1816,3 +1816,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:38:55] [INFO] Mega-step 1/65: docs(day062): add O(1) time and O(capacity) space complexity proofs
 [2026-12-14 23:38:55] [INFO] Mega-step 2/65: docs(day062): draw doubly-linked list + hash map pointer diagram
 [2026-12-14 23:38:56] [INFO] Mega-step 3/65: docs(day062): document sentinel head and tail node invariants
+[2026-12-14 23:38:56] [INFO] Mega-step 4/65: docs(day062): explain eviction tie-breaking and recency promotion rules
