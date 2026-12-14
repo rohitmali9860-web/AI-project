@@ -1864,3 +1864,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:08] [INFO] Mega-step 49/65: test(day062): add tests for clear() and subsequent reuse integrity
 [2026-12-14 23:39:08] [INFO] Mega-step 50/65: test(day062): verify hit/miss/eviction telemetry counters and hit_rate
 [2026-12-14 23:39:08] [INFO] Mega-step 51/65: test(day062): verify on_evict callback receives evicted key and value
+[2026-12-14 23:39:08] [INFO] Mega-step 52/65: test(day062): add tests for resize() growing and shrinking capacity
