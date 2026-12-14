@@ -1835,3 +1835,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:00] [INFO] Mega-step 20/65: feat(day062): implement get(key) with O(1) lookup and promotion
 [2026-12-14 23:39:01] [INFO] Mega-step 21/65: feat(day062): implement put(key, value) with update and capacity eviction
 [2026-12-14 23:39:01] [INFO] Mega-step 22/65: feat(day062): validate positive integer capacity in __init__
+[2026-12-14 23:39:01] [INFO] Mega-step 23/65: feat(day062): implement peek(key) for non-mutating inspection
