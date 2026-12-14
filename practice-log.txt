@@ -1846,3 +1846,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:03] [INFO] Mega-step 31/65: feat(day062): compute hit_rate property with zero-division guard
 [2026-12-14 23:39:03] [INFO] Mega-step 32/65: feat(day062): support optional on_evict callback invocation
 [2026-12-14 23:39:04] [INFO] Mega-step 33/65: feat(day062): add dynamic resize(new_capacity) with bulk LRU trimming
+[2026-12-14 23:39:04] [INFO] Mega-step 34/65: feat(day062): add optional per-entry TTL expiration timestamp support
