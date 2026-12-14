@@ -1839,3 +1839,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:01] [INFO] Mega-step 24/65: feat(day062): implement delete(key) to remove arbitrary entries in O(1)
 [2026-12-14 23:39:02] [INFO] Mega-step 25/65: feat(day062): implement clear() to reset map and sentinel links cleanly
 [2026-12-14 23:39:02] [INFO] Mega-step 26/65: feat(day062): implement __contains__ membership check without mutating recency
+[2026-12-14 23:39:02] [INFO] Mega-step 27/65: feat(day062): implement __len__ returning active entry count
