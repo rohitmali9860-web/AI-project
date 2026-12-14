@@ -1862,3 +1862,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:07] [INFO] Mega-step 47/65: test(day062): verify peek() does not alter eviction priority
 [2026-12-14 23:39:07] [INFO] Mega-step 48/65: test(day062): add tests for delete() on head, middle, and tail nodes
 [2026-12-14 23:39:08] [INFO] Mega-step 49/65: test(day062): add tests for clear() and subsequent reuse integrity
+[2026-12-14 23:39:08] [INFO] Mega-step 50/65: test(day062): verify hit/miss/eviction telemetry counters and hit_rate
