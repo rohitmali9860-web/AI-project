@@ -1858,3 +1858,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:06] [INFO] Mega-step 43/65: test(day062): verify get() promotes accessed entry to most-recent
 [2026-12-14 23:39:06] [INFO] Mega-step 44/65: test(day062): verify updating existing key refreshes value and recency
 [2026-12-14 23:39:07] [INFO] Mega-step 45/65: test(day062): add boundary tests for capacity=1 single-slot cache
+[2026-12-14 23:39:07] [INFO] Mega-step 46/65: test(day062): verify ValueError raised for zero and negative capacities
