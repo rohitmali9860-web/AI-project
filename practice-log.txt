@@ -1854,3 +1854,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:05] [INFO] Mega-step 39/65: feat(day062): add JSON-friendly snapshot export and hydration helpers
 [2026-12-14 23:39:05] [INFO] Mega-step 40/65: feat(day062): add rich __repr__ displaying capacity, size, and hit rate
 [2026-12-14 23:39:06] [INFO] Mega-step 41/65: test(day062): add basic put and get hit/miss unit tests
+[2026-12-14 23:39:06] [INFO] Mega-step 42/65: test(day062): verify LRU eviction order when exceeding capacity
