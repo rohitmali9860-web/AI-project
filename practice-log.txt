@@ -1856,3 +1856,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-14 23:39:06] [INFO] Mega-step 41/65: test(day062): add basic put and get hit/miss unit tests
 [2026-12-14 23:39:06] [INFO] Mega-step 42/65: test(day062): verify LRU eviction order when exceeding capacity
 [2026-12-14 23:39:06] [INFO] Mega-step 43/65: test(day062): verify get() promotes accessed entry to most-recent
+[2026-12-14 23:39:06] [INFO] Mega-step 44/65: test(day062): verify updating existing key refreshes value and recency
