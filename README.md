@@ -116,3 +116,4 @@ Or double-click `run_daily.bat`.
 | [Day 060](day060/) | 2026-12-07 | Flask Mini-Features | Flask Auth & Sliding-Window Rate Limiter Decorators | 🟡 Scaffolded |
 | [Day 061](day061/) | 2026-12-08 | File & Data Handling | Atomic Safe File Writer & Backup Manager | 🟡 Scaffolded |
 | [Day 062](day062/) | 2026-12-14 | Algorithms & Data Structures | LRU (Least Recently Used) Cache Implementation | 🟡 Scaffolded |
+| [Day 063](day063/) | 2026-12-15 | GS1 / Barcode Utilities | Code 128 Modulo-103 Checksum Calculator | 🟡 Scaffolded |
