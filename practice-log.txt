@@ -1949,3 +1949,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:48] [INFO] Century-Dec17: docs(century): document historic 100+ commit milestone architecture for 2026-12-17
 [2026-12-17 23:58:48] [INFO] Century-Dec17: docs(engine): add Mermaid DAG execution sequence diagram
 [2026-12-17 23:58:48] [INFO] Century-Dec17: docs(engine): document Kahn algorithm O(V + E) complexity bounds
+[2026-12-17 23:58:49] [INFO] Century-Dec17: docs(engine): document parallel execution_stages() scheduling semantics
