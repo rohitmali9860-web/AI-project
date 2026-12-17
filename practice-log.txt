@@ -1957,3 +1957,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:50] [INFO] Century-Dec17: docs(engine): document upstream failure propagation and SKIPPED state
 [2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add production error-handling best practices
 [2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add guide for wrapping external REST API calls as TaskNodes
+[2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add guide for composing multi-stage ETL pipelines
