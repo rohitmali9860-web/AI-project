@@ -1979,3 +1979,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:58] [INFO] Century-Dec17: test(engine): verify execution_stages() isolates independent branches
 [2026-12-17 23:58:58] [INFO] Century-Dec17: test(engine): verify RetryPolicy.delay_for_attempt scales exponentially
 [2026-12-17 23:58:58] [INFO] Century-Dec17: test(engine): verify max_attempts=1 performs zero retry loops
+[2026-12-17 23:58:59] [INFO] Century-Dec17: test(engine): verify execute_with_retry propagates final exception type
