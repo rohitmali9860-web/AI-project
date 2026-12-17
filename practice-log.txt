@@ -1990,3 +1990,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:01] [INFO] Century-Dec17: test(engine): verify EventBus history preserves chronological emission order
 [2026-12-17 23:59:02] [INFO] Century-Dec17: test(engine): verify EventBus supports multiple subscribers on same event
 [2026-12-17 23:59:02] [INFO] Century-Dec17: test(engine): verify WorkflowEngine passes initial_context into root nodes
+[2026-12-17 23:59:02] [INFO] Century-Dec17: test(engine): verify WorkflowEngine forwards upstream outputs to downstream inputs
