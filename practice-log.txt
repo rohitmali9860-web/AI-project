@@ -2001,3 +2001,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:05] [INFO] Century-Dec17: test(analytics): verify generate_stats.py parses git commit date history
 [2026-12-17 23:59:05] [INFO] Century-Dec17: test(analytics): verify PRACTICE_STATS.md markdown table structure
 [2026-12-17 23:59:06] [INFO] Century-Dec17: perf(dag): minimize deque churn during Kahn topological traversal
+[2026-12-17 23:59:06] [INFO] Century-Dec17: perf(dag): pre-allocate in_degree and dependents maps for dense graphs
