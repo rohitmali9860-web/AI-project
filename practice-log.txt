@@ -2004,3 +2004,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:06] [INFO] Century-Dec17: perf(dag): pre-allocate in_degree and dependents maps for dense graphs
 [2026-12-17 23:59:06] [INFO] Century-Dec17: perf(cache): keep cache digest keys compact at 16 hex chars
 [2026-12-17 23:59:07] [INFO] Century-Dec17: perf(executor): avoid unnecessary context copies on single-root runs
+[2026-12-17 23:59:07] [INFO] Century-Dec17: perf(retry): short-circuit zero-delay retries without sleep invocation
