@@ -1970,3 +1970,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:55] [INFO] Century-Dec17: types(engine): verify strict PEP 484 type coverage across cli.py
 [2026-12-17 23:58:55] [INFO] Century-Dec17: types(analytics): verify return type annotations in generate_stats.py
 [2026-12-17 23:58:55] [INFO] Century-Dec17: test(engine): verify empty DAG returns empty topological order cleanly
+[2026-12-17 23:58:56] [INFO] Century-Dec17: test(engine): verify single-node DAG executes without dependencies
