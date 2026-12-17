@@ -30,7 +30,7 @@ def generate_markdown() -> str:
     top_days = counts.most_common(10)
 
     lines = [
-        "# Daily Python Practice — Repository Analytics",
+        "# Daily Python Practice -- Repository Analytics",
         "",
         f"> Automatically generated on **{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}**",
         "",
@@ -56,8 +56,7 @@ def generate_markdown() -> str:
         lines.append(f"| {rank} | `{date_str}` | **{count}** | `{bar}` |")
 
     lines.append("")
-    return "
-".join(lines)
+    return "\n".join(lines)
 
 
 def main() -> int:
