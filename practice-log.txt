@@ -1994,3 +1994,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:03] [INFO] Century-Dec17: test(engine): verify WorkflowEngine marks transitive dependents as SKIPPED on failure
 [2026-12-17 23:59:03] [INFO] Century-Dec17: test(engine): verify WorkflowEngine records per-task duration_ms timings
 [2026-12-17 23:59:03] [INFO] Century-Dec17: test(engine): verify WorkflowEngine records total_duration_ms on PipelineReport
+[2026-12-17 23:59:04] [INFO] Century-Dec17: test(engine): verify WorkflowEngine.register supports fluent method chaining
