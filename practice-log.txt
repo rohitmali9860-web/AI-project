@@ -2007,3 +2007,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:07] [INFO] Century-Dec17: perf(retry): short-circuit zero-delay retries without sleep invocation
 [2026-12-17 23:59:07] [INFO] Century-Dec17: perf(hooks): avoid empty listener list lookups via dict.get
 [2026-12-17 23:59:08] [INFO] Century-Dec17: perf(engine): benchmark 1,000-node linear DAG resolution under 5ms
+[2026-12-17 23:59:08] [INFO] Century-Dec17: perf(engine): benchmark 500-node fan-out/fan-in pipeline throughput
