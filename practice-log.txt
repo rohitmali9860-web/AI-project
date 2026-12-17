@@ -1955,3 +1955,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:50] [INFO] Century-Dec17: docs(engine): document deterministic SHA-256 input cache key generation
 [2026-12-17 23:58:50] [INFO] Century-Dec17: docs(engine): add event payload schema reference for EventBus listeners
 [2026-12-17 23:58:50] [INFO] Century-Dec17: docs(engine): document upstream failure propagation and SKIPPED state
+[2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add production error-handling best practices
