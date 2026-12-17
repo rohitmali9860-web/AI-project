@@ -1935,3 +1935,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:57:14] [INFO] Century-Dec17: feat(engine): initialize new ai_workflow_engine package
 [2026-12-17 23:57:14] [INFO] Century-Dec17: feat(engine): add typed TaskNode, RetryPolicy, and PipelineReport models
 [2026-12-17 23:57:15] [INFO] Century-Dec17: feat(dag): implement WorkflowDAG with Kahn topological sort and stage grouping
+[2026-12-17 23:57:15] [INFO] Century-Dec17: feat(cache): implement SHA-256 keyed TTL ResultCache with hit-rate metrics
