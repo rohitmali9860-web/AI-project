@@ -2010,3 +2010,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:08] [INFO] Century-Dec17: perf(engine): benchmark 500-node fan-out/fan-in pipeline throughput
 [2026-12-17 23:59:08] [INFO] Century-Dec17: refactor(dag): clarify stage-level dependency frontier progression
 [2026-12-17 23:59:09] [INFO] Century-Dec17: refactor(models): keep RetryPolicy immutable with frozen dataclass
+[2026-12-17 23:59:09] [INFO] Century-Dec17: refactor(models): use str Enum for JSON-friendly TaskStatus values
