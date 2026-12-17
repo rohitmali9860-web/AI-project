@@ -1959,3 +1959,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add guide for wrapping external REST API calls as TaskNodes
 [2026-12-17 23:58:51] [INFO] Century-Dec17: docs(engine): add guide for composing multi-stage ETL pipelines
 [2026-12-17 23:58:52] [INFO] Century-Dec17: docs(engine): add guide for integrating GS1 barcode validators into workflows
+[2026-12-17 23:58:52] [INFO] Century-Dec17: docs(engine): add troubleshooting table for CycleDetectedError diagnostics
