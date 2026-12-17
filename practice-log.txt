@@ -1973,3 +1973,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:56] [INFO] Century-Dec17: test(engine): verify single-node DAG executes without dependencies
 [2026-12-17 23:58:56] [INFO] Century-Dec17: test(engine): verify diamond dependency graph resolves deterministically
 [2026-12-17 23:58:56] [INFO] Century-Dec17: test(engine): verify 3-node cycle raises CycleDetectedError with cycle members
+[2026-12-17 23:58:57] [INFO] Century-Dec17: test(engine): verify self-loop dependency is rejected as a cycle
