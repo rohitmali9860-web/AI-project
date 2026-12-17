@@ -1976,3 +1976,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:57] [INFO] Century-Dec17: test(engine): verify self-loop dependency is rejected as a cycle
 [2026-12-17 23:58:57] [INFO] Century-Dec17: test(engine): verify duplicate task registration raises ValueError
 [2026-12-17 23:58:57] [INFO] Century-Dec17: test(engine): verify topological ordering stability under lexicographical ties
+[2026-12-17 23:58:58] [INFO] Century-Dec17: test(engine): verify execution_stages() isolates independent branches
