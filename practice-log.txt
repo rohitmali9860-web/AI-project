@@ -2013,3 +2013,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:09] [INFO] Century-Dec17: refactor(models): use str Enum for JSON-friendly TaskStatus values
 [2026-12-17 23:59:09] [INFO] Century-Dec17: refactor(cache): isolate _CacheEntry container for clean TTL checks
 [2026-12-17 23:59:10] [INFO] Century-Dec17: refactor(retry): keep clock and sleep hooks injectable for deterministic tests
+[2026-12-17 23:59:10] [INFO] Century-Dec17: refactor(executor): separate cache lookup phase from task execution phase
