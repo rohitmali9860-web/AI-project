@@ -1987,3 +1987,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:59:00] [INFO] Century-Dec17: test(engine): verify ResultCache.hit_rate returns 0.0 when no lookups occurred
 [2026-12-17 23:59:01] [INFO] Century-Dec17: test(engine): verify ResultCache.clear resets active cache storage
 [2026-12-17 23:59:01] [INFO] Century-Dec17: test(engine): verify EventBus wildcard '*' subscriber receives every lifecycle event
+[2026-12-17 23:59:01] [INFO] Century-Dec17: test(engine): verify EventBus history preserves chronological emission order
