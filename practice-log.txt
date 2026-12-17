@@ -1983,3 +1983,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:58:59] [INFO] Century-Dec17: test(engine): verify CircuitBreaker transitions closed -> open -> closed
 [2026-12-17 23:58:59] [INFO] Century-Dec17: test(engine): verify CircuitBreaker resets failure count on record_success
 [2026-12-17 23:59:00] [INFO] Century-Dec17: test(engine): verify ResultCache.build_key is invariant to dict key ordering
+[2026-12-17 23:59:00] [INFO] Century-Dec17: test(engine): verify ResultCache expires stale entries on monotonic clock tick
