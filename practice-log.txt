@@ -1939,3 +1939,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-17 23:57:15] [INFO] Century-Dec17: feat(retry): add exponential backoff retry executor and CircuitBreaker
 [2026-12-17 23:57:16] [INFO] Century-Dec17: feat(hooks): add pub/sub EventBus for workflow observability
 [2026-12-17 23:57:16] [INFO] Century-Dec17: feat(executor): implement full WorkflowEngine orchestration loop
+[2026-12-17 23:57:19] [INFO] Century-Dec17: feat(cli): add runnable barcode-processing demo pipeline CLI
