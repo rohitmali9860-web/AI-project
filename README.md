@@ -118,3 +118,4 @@ Or double-click `run_daily.bat`.
 | [Day 062](day062/) | 2026-12-14 | Algorithms & Data Structures | LRU (Least Recently Used) Cache Implementation | 🟡 Scaffolded |
 | [Day 063](day063/) | 2026-12-15 | GS1 / Barcode Utilities | Code 128 Modulo-103 Checksum Calculator | 🟡 Scaffolded |
 | [Day 064](day064/) | 2026-12-17 | Algorithms & Data Structures | Trie (Prefix Tree) for Fast Autocomplete | 🟡 Scaffolded |
+| [Day 065](day065/) | 2026-12-18 | GS1 / Barcode Utilities | EAN-13 & UPC-A Check Digit Calculator | 🟡 Scaffolded |
