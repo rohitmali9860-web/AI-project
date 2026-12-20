@@ -2098,3 +2098,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-20 22:58:28] [INFO] Extended-Dec20 15/29: feat(day066): add statement_summary() filtering by date range and type
 [2026-12-20 22:58:28] [INFO] Extended-Dec20 16/29: feat(day066): add daily withdrawal limit tracker with reset logic
 [2026-12-20 22:58:29] [INFO] Extended-Dec20 17/29: feat(day066): implement JSON serialization and ledger export helper
+[2026-12-20 22:58:29] [INFO] Extended-Dec20 18/29: test(day066): add unit tests for valid and invalid deposit amounts
