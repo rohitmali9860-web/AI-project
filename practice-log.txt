@@ -2082,3 +2082,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-20 19:25:35] [INFO] [SUCCESS] Pushed Day 066 (Dark Green tier) to origin/main successfully.
 [2026-12-20 19:25:35] [INFO] === Completed Daily Python Practice Run for Day 066 ===
 [2026-12-20 22:58:24] [INFO] Extended-Dec20 1/29: docs(day066): add OOP class hierarchy diagram for BankAccount and Ledger
+[2026-12-20 22:58:24] [INFO] Extended-Dec20 2/29: docs(day066): document Decimal precision rules for financial arithmetic
