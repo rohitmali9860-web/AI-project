@@ -2102,3 +2102,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-20 22:58:29] [INFO] Extended-Dec20 19/29: test(day066): add unit tests for withdraw() and InsufficientFundsError
 [2026-12-20 22:58:29] [INFO] Extended-Dec20 20/29: test(day066): verify atomic transfer preserves total balance across accounts
 [2026-12-20 22:58:30] [INFO] Extended-Dec20 21/29: test(day066): verify failed transfer rolls back source account cleanly
+[2026-12-20 22:58:30] [INFO] Extended-Dec20 22/29: test(day066): add unit tests for CheckingAccount overdraft boundary
