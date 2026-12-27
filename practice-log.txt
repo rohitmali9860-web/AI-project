@@ -2188,3 +2188,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:26] [INFO] Extended-Dec27 21/29: test(day068): verify exceeding limit returns HTTP 429 with Retry-After
 [2026-12-27 23:30:26] [INFO] Extended-Dec27 22/29: test(day068): verify sliding window unblocks requests after window expiration
 [2026-12-27 23:30:27] [INFO] Extended-Dec27 23/29: test(day068): verify independent rate-limit buckets per client IP
+[2026-12-27 23:30:27] [INFO] Extended-Dec27 24/29: test(day068): verify stacked require_api_key and rate_limit decorators preserve order
