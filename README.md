@@ -121,3 +121,4 @@ Or double-click `run_daily.bat`.
 | [Day 065](day065/) | 2026-12-18 | GS1 / Barcode Utilities | EAN-13 & UPC-A Check Digit Calculator | 🟡 Scaffolded |
 | [Day 066](day066/) | 2026-12-20 | OOP Practice | Bank Account & Transaction Engine (OOP) | 🟡 Scaffolded |
 | [Day 067](day067/) | 2026-12-26 | GS1 / Barcode Utilities | GS1 Application Identifier (AI) Barcode Parser | 🟡 Scaffolded |
+| [Day 068](day068/) | 2026-12-27 | Flask Mini-Features | Flask Auth & Sliding-Window Rate Limiter Decorators | 🟡 Scaffolded |
