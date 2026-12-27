@@ -2166,3 +2166,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 12:26:42] [INFO] [SUCCESS] Pushed Day 068 (Dark Green tier) to origin/main successfully.
 [2026-12-27 12:26:42] [INFO] === Completed Daily Python Practice Run for Day 068 ===
 [2026-12-27 23:30:20] [INFO] Extended-Dec27 1/29: docs(day068): document sliding-window log vs fixed-window rate limiting
+[2026-12-27 23:30:20] [INFO] Extended-Dec27 2/29: docs(day068): specify X-API-Key and Bearer Authorization header formats
