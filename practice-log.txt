@@ -2171,3 +2171,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:21] [INFO] Extended-Dec27 4/29: scaffold(day068): define RateLimitConfig dataclass with window and burst
 [2026-12-27 23:30:21] [INFO] Extended-Dec27 5/29: scaffold(day068): define AuthPrincipal dataclass for verified callers
 [2026-12-27 23:30:21] [INFO] Extended-Dec27 6/29: types(day068): add strict Callable and ParamSpec decorator type hints
+[2026-12-27 23:30:22] [INFO] Extended-Dec27 7/29: feat(day068): implement constant-time API key comparison using hmac.compare_digest
