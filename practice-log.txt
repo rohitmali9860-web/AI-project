@@ -2185,3 +2185,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:25] [INFO] Extended-Dec27 18/29: test(day068): add unit tests for missing and invalid API key returning 401
 [2026-12-27 23:30:25] [INFO] Extended-Dec27 19/29: test(day068): verify valid API key grants access and preserves wrapped metadata
 [2026-12-27 23:30:26] [INFO] Extended-Dec27 20/29: test(day068): verify requests within limit succeed with remaining count headers
+[2026-12-27 23:30:26] [INFO] Extended-Dec27 21/29: test(day068): verify exceeding limit returns HTTP 429 with Retry-After
