@@ -2168,3 +2168,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:20] [INFO] Extended-Dec27 1/29: docs(day068): document sliding-window log vs fixed-window rate limiting
 [2026-12-27 23:30:20] [INFO] Extended-Dec27 2/29: docs(day068): specify X-API-Key and Bearer Authorization header formats
 [2026-12-27 23:30:21] [INFO] Extended-Dec27 3/29: docs(day068): document HTTP 401, 403, and 429 JSON error contracts
+[2026-12-27 23:30:21] [INFO] Extended-Dec27 4/29: scaffold(day068): define RateLimitConfig dataclass with window and burst
