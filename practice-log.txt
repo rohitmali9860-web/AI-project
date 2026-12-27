@@ -2178,3 +2178,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:23] [INFO] Extended-Dec27 11/29: feat(day068): evict expired timestamps outside rolling window in O(k)
 [2026-12-27 23:30:23] [INFO] Extended-Dec27 12/29: feat(day068): implement rate_limit(max_requests, window_seconds) decorator
 [2026-12-27 23:30:23] [INFO] Extended-Dec27 13/29: feat(day068): attach X-RateLimit-Limit and X-RateLimit-Remaining headers
+[2026-12-27 23:30:24] [INFO] Extended-Dec27 14/29: feat(day068): attach Retry-After header on HTTP 429 throttled responses
