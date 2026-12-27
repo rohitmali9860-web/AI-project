@@ -2181,3 +2181,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-27 23:30:24] [INFO] Extended-Dec27 14/29: feat(day068): attach Retry-After header on HTTP 429 throttled responses
 [2026-12-27 23:30:24] [INFO] Extended-Dec27 15/29: feat(day068): support client identity extraction from X-Forwarded-For or remote_addr
 [2026-12-27 23:30:24] [INFO] Extended-Dec27 16/29: feat(day068): add thread-safe lock around shared rate-limiter buckets
+[2026-12-27 23:30:25] [INFO] Extended-Dec27 17/29: feat(day068): add injectable monotonic clock for deterministic window testing
