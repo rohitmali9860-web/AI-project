@@ -2303,3 +2303,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:54] [INFO] Mega-Dec28: test(gs1-studio): verify audit_zpl_label detects missing ^XZ closing tag
 [2026-12-28 23:14:54] [INFO] Mega-Dec28: test(gs1-studio): verify audit_zpl_label detects labels lacking any barcode field
 [2026-12-28 23:14:55] [INFO] Mega-Dec28: test(gs1-studio): verify audit_gs1_payload accepts both HRI and raw FNC1 payloads
+[2026-12-28 23:14:55] [INFO] Mega-Dec28: test(gs1-studio): verify audit_gs1_payload captures GS1ParseError in findings
