@@ -2309,3 +2309,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:56] [INFO] Mega-Dec28: perf(gs1-studio): keep Code 128B Mod-103 loop strictly linear in payload length
 [2026-12-28 23:14:56] [INFO] Mega-Dec28: perf(gs1-studio): use O(1) dictionary lookup for AI_REGISTRY prefix dispatch
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): avoid regex backtracking in HRI_PATTERN token matcher
+[2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 50,000 GTIN-14 validations under 50ms
