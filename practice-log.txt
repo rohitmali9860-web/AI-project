@@ -2270,3 +2270,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:44] [INFO] Mega-Dec28: test(gs1-studio): verify all-zero GTIN-14 check digit resolves to 0
 [2026-12-28 23:14:45] [INFO] Mega-Dec28: test(gs1-studio): verify all-nine GTIN-13 payload check digit accuracy
 [2026-12-28 23:14:45] [INFO] Mega-Dec28: test(gs1-studio): verify non-digit characters raise ValueError in check_digits
+[2026-12-28 23:14:45] [INFO] Mega-Dec28: test(gs1-studio): verify empty input raises ValueError in compute_gs1_check_digit
