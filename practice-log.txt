@@ -2247,3 +2247,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^BC Code 128 orientation and module width
 [2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^BX GS1 DataMatrix ECC-200 parameters
 [2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): add 203 dpi vs 300 dpi label dot-conversion reference
+[2026-12-28 23:14:37] [INFO] Mega-Dec28: docs(gs1-studio): add 4x6 inch shipping label ZPL template walkthrough
