@@ -2293,3 +2293,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:51] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 handles terminal variable AI without trailing GS
 [2026-12-28 23:14:52] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 tolerates redundant consecutive GS separators
 [2026-12-28 23:14:52] [INFO] Mega-Dec28: test(gs1-studio): verify format_hri reproduces canonical parenthesized representation
+[2026-12-28 23:14:52] [INFO] Mega-Dec28: test(gs1-studio): verify to_dict maps AI titles to parsed string values
