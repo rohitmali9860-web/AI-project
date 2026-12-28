@@ -2299,3 +2299,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:53] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder emits ^BCN with >;>8 GS1-128 FNC1 mode
 [2026-12-28 23:14:53] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder emits ^BXN with _1 GS1 DataMatrix FNC1 escape
 [2026-12-28 23:14:54] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder supports fluent method chaining
+[2026-12-28 23:14:54] [INFO] Mega-Dec28: test(gs1-studio): verify audit_zpl_label detects missing ^XA opening tag
