@@ -2239,3 +2239,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:33] [INFO] Mega-Dec28: docs(gs1-studio): document SSCC-18 logistic unit numbering structure
 [2026-12-28 23:14:33] [INFO] Mega-Dec28: docs(gs1-studio): add worked GS1 Modulo-10 weighting table example
 [2026-12-28 23:14:33] [INFO] Mega-Dec28: docs(gs1-studio): add worked Code 128 Set B Modulo-103 calculation table
+[2026-12-28 23:14:34] [INFO] Mega-Dec28: docs(gs1-studio): document FNC1 symbology identifiers ]C1 and ]d2
