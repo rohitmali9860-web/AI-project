@@ -2253,3 +2253,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:38] [INFO] Mega-Dec28: docs(gs1-studio): add troubleshooting guide for GS1ParseError messages
 [2026-12-28 23:14:38] [INFO] Mega-Dec28: docs(gs1-studio): add troubleshooting guide for ZPL ^FD/^FS balance errors
 [2026-12-28 23:14:38] [INFO] Mega-Dec28: docs(gs1-studio): document public API stability guarantees for v1.0.0
+[2026-12-28 23:14:39] [INFO] Mega-Dec28: docs(gs1-studio): add integration guide with projects/ai_workflow_engine
