@@ -2310,3 +2310,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:56] [INFO] Mega-Dec28: perf(gs1-studio): use O(1) dictionary lookup for AI_REGISTRY prefix dispatch
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): avoid regex backtracking in HRI_PATTERN token matcher
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 50,000 GTIN-14 validations under 50ms
+[2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 10,000 GS1-128 raw parse cycles under 80ms
