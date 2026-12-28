@@ -2249,3 +2249,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): add 203 dpi vs 300 dpi label dot-conversion reference
 [2026-12-28 23:14:37] [INFO] Mega-Dec28: docs(gs1-studio): add 4x6 inch shipping label ZPL template walkthrough
 [2026-12-28 23:14:37] [INFO] Mega-Dec28: docs(gs1-studio): add pharmacy UDI GS1 DataMatrix compliance checklist
+[2026-12-28 23:14:37] [INFO] Mega-Dec28: docs(gs1-studio): add retail pallet SSCC-18 label audit guide
