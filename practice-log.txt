@@ -2268,3 +2268,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:44] [INFO] Mega-Dec28: test(gs1-studio): verify GTIN-14 check digit calculation for 10012345678902
 [2026-12-28 23:14:44] [INFO] Mega-Dec28: test(gs1-studio): verify SSCC-18 check digit calculation for logistic units
 [2026-12-28 23:14:44] [INFO] Mega-Dec28: test(gs1-studio): verify all-zero GTIN-14 check digit resolves to 0
+[2026-12-28 23:14:45] [INFO] Mega-Dec28: test(gs1-studio): verify all-nine GTIN-13 payload check digit accuracy
