@@ -2320,3 +2320,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:59] [INFO] Mega-Dec28: style(gs1-studio): verify PEP 8 formatting across check_digits.py and ai_schema.py
 [2026-12-28 23:15:00] [INFO] Mega-Dec28: style(gs1-studio): verify PEP 8 formatting across parser.py and zpl_builder.py
 [2026-12-28 23:15:00] [INFO] Mega-Dec28: style(gs1-studio): verify PEP 8 formatting across validator.py and cli.py
+[2026-12-28 23:15:00] [INFO] Mega-Dec28: security(gs1-studio): reject non-digit payloads before integer conversion
