@@ -2277,3 +2277,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:46] [INFO] Mega-Dec28: test(gs1-studio): verify normalize_to_gtin14 rejects invalid check digits
 [2026-12-28 23:14:47] [INFO] Mega-Dec28: test(gs1-studio): verify Code 128B rejects control characters below ASCII 32
 [2026-12-28 23:14:47] [INFO] Mega-Dec28: test(gs1-studio): verify Code 128B rejects non-ASCII characters above 126
+[2026-12-28 23:14:47] [INFO] Mega-Dec28: test(gs1-studio): verify AI_REGISTRY includes fixed-length AI 00, 01, 02, 410
