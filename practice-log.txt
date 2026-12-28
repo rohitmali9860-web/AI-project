@@ -2264,3 +2264,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:41] [INFO] Mega-Dec28: types(gs1-studio): verify ParsedElement frozen value semantics
 [2026-12-28 23:14:42] [INFO] Mega-Dec28: test(gs1-studio): verify GTIN-8 check digit calculation for 96385074
 [2026-12-28 23:14:43] [INFO] Mega-Dec28: test(gs1-studio): verify UPC-A check digit calculation for 036000291452
+[2026-12-28 23:14:44] [INFO] Mega-Dec28: test(gs1-studio): verify EAN-13 check digit calculation for 4006381333931
