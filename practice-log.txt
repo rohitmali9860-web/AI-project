@@ -2228,3 +2228,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:29] [INFO] Mega-Dec28: feat(gs1-studio): implement raw FNC1/GS and HRI GS1-128 barcode parser
 [2026-12-28 23:14:30] [INFO] Mega-Dec28: feat(gs1-studio): implement ZPLBuilder for GS1-128 and DataMatrix Zebra labels
 [2026-12-28 23:14:30] [INFO] Mega-Dec28: feat(gs1-studio): add ZPL II and GS1 payload QC auditor module
+[2026-12-28 23:14:30] [INFO] Mega-Dec28: feat(gs1-studio): add runnable GS1 parsing, ZPL generation, and QC audit CLI
