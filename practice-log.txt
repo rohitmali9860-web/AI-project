@@ -2287,3 +2287,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:49] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri validates month range 01..12 on AI 17
 [2026-12-28 23:14:50] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri allows day=00 end-of-month expiry dates
 [2026-12-28 23:14:50] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 strips ]C1 Code 128 AIM prefix
+[2026-12-28 23:14:50] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 strips ]d2 DataMatrix AIM prefix
