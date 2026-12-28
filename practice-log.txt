@@ -2312,3 +2312,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 50,000 GTIN-14 validations under 50ms
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 10,000 GS1-128 raw parse cycles under 80ms
 [2026-12-28 23:14:57] [INFO] Mega-Dec28: perf(gs1-studio): benchmark 5,000 ZPL label generations under 40ms
+[2026-12-28 23:14:58] [INFO] Mega-Dec28: refactor(gs1-studio): keep VALID_GS1_LENGTHS as immutable tuple constant
