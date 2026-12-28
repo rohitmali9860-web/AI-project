@@ -2230,3 +2230,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:30] [INFO] Mega-Dec28: feat(gs1-studio): add ZPL II and GS1 payload QC auditor module
 [2026-12-28 23:14:30] [INFO] Mega-Dec28: feat(gs1-studio): add runnable GS1 parsing, ZPL generation, and QC audit CLI
 [2026-12-28 23:14:30] [INFO] Mega-Dec28: refactor(gs1-studio): export clean public API from package __init__.py
+[2026-12-28 23:14:31] [INFO] Mega-Dec28: test(gs1-studio): add comprehensive unittest suite for check digits, parser, ZPL, and QC
