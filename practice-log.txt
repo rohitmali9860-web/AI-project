@@ -2243,3 +2243,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:34] [INFO] Mega-Dec28: docs(gs1-studio): explain ASCII 29 (GS) delimiter rules for variable-length AIs
 [2026-12-28 23:14:35] [INFO] Mega-Dec28: docs(gs1-studio): document GS1 date AI (11, 13, 15, 17) YYMMDD conventions
 [2026-12-28 23:14:35] [INFO] Mega-Dec28: docs(gs1-studio): explain day=00 end-of-month convention for GS1 expiry dates
+[2026-12-28 23:14:35] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^PW, ^LL, and ^LH coordinate system
