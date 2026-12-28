@@ -2285,3 +2285,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:49] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri enforces max_length on batch/lot AI 10
 [2026-12-28 23:14:49] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri enforces numeric_only on AI 37 item count
 [2026-12-28 23:14:49] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri validates month range 01..12 on AI 17
+[2026-12-28 23:14:50] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri allows day=00 end-of-month expiry dates
