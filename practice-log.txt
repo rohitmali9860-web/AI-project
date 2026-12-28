@@ -2273,3 +2273,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:45] [INFO] Mega-Dec28: test(gs1-studio): verify empty input raises ValueError in compute_gs1_check_digit
 [2026-12-28 23:14:46] [INFO] Mega-Dec28: test(gs1-studio): verify unsupported lengths fail validate_gs1_number cleanly
 [2026-12-28 23:14:46] [INFO] Mega-Dec28: test(gs1-studio): verify normalize_to_gtin14 left-pads GTIN-8 with six zeros
+[2026-12-28 23:14:46] [INFO] Mega-Dec28: test(gs1-studio): verify normalize_to_gtin14 left-pads UPC-A with two zeros
