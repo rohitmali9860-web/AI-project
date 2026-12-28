@@ -2245,3 +2245,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:35] [INFO] Mega-Dec28: docs(gs1-studio): explain day=00 end-of-month convention for GS1 expiry dates
 [2026-12-28 23:14:35] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^PW, ^LL, and ^LH coordinate system
 [2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^BC Code 128 orientation and module width
+[2026-12-28 23:14:36] [INFO] Mega-Dec28: docs(gs1-studio): document ZPL II ^BX GS1 DataMatrix ECC-200 parameters
