@@ -2281,3 +2281,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:48] [INFO] Mega-Dec28: test(gs1-studio): verify AI_REGISTRY includes date AIs 11, 13, 15, 17
 [2026-12-28 23:14:48] [INFO] Mega-Dec28: test(gs1-studio): verify AI_REGISTRY includes variable-length AIs 10, 21, 30, 37
 [2026-12-28 23:14:48] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri parses multi-AI shipping labels accurately
+[2026-12-28 23:14:49] [INFO] Mega-Dec28: test(gs1-studio): verify parse_hri rejects unknown AI codes with GS1ParseError
