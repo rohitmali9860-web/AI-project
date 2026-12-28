@@ -2297,3 +2297,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:52] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder starts every output with ^XA and ends with ^XZ
 [2026-12-28 23:14:53] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder emits ^PW and ^LL matching LabelSpec dimensions
 [2026-12-28 23:14:53] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder emits ^BCN with >;>8 GS1-128 FNC1 mode
+[2026-12-28 23:14:53] [INFO] Mega-Dec28: test(gs1-studio): verify ZPLBuilder emits ^BXN with _1 GS1 DataMatrix FNC1 escape
