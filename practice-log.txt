@@ -2290,3 +2290,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-28 23:14:50] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 strips ]d2 DataMatrix AIM prefix
 [2026-12-28 23:14:51] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 handles consecutive fixed-length AIs without GS
 [2026-12-28 23:14:51] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 splits variable-length AIs on ASCII 29
+[2026-12-28 23:14:51] [INFO] Mega-Dec28: test(gs1-studio): verify parse_raw_gs1 handles terminal variable AI without trailing GS
