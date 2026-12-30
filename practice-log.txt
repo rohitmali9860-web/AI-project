@@ -2383,3 +2383,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:37] [INFO] Mega-Dec30: docs(rfid-studio): document SSCC-96 header byte 0x31 binary bit layout
 [2026-12-30 23:03:37] [INFO] Mega-Dec30: docs(rfid-studio): document EPC filter values 0..7 for retail and logistics
 [2026-12-30 23:03:38] [INFO] Mega-Dec30: docs(rfid-studio): add complete SGTIN-96 partition 0..6 bit-width table
+[2026-12-30 23:03:38] [INFO] Mega-Dec30: docs(rfid-studio): add complete SSCC-96 partition 0..6 bit-width table
