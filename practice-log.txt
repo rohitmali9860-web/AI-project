@@ -2386,3 +2386,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:38] [INFO] Mega-Dec30: docs(rfid-studio): add complete SSCC-96 partition 0..6 bit-width table
 [2026-12-30 23:03:38] [INFO] Mega-Dec30: docs(rfid-studio): document 38-bit SGTIN-96 serial range up to 274,877,906,943
 [2026-12-30 23:03:38] [INFO] Mega-Dec30: docs(rfid-studio): document 24-bit reserved zero-padding in SSCC-96 tags
+[2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): explain GTIN-14 indicator digit placement inside item reference
