@@ -2477,3 +2477,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:04:01] [INFO] Mega-Dec30: security(rfid-studio): reject malformed non-hex payloads before base-16 parsing
 [2026-12-30 23:04:01] [INFO] Mega-Dec30: security(rfid-studio): bound regex match strictly to hex character class [0-9A-Fa-f]+
 [2026-12-30 23:04:01] [INFO] Mega-Dec30: security(rfid-studio): enforce strict 96-bit exact length check on every EPC decode
+[2026-12-30 23:04:01] [INFO] Mega-Dec30: security(rfid-studio): reject corrupted reserved bits to prevent covert tag data
