@@ -2379,3 +2379,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:36] [INFO] Mega-Dec30: docs(record): launch 150-commit ALL-TIME LARGEST single-day milestone for 2026-12-30
 [2026-12-30 23:03:36] [INFO] Mega-Dec30: docs(rfid-studio): document EPC Gen2 UHF 96-bit memory bank layout
 [2026-12-30 23:03:37] [INFO] Mega-Dec30: docs(rfid-studio): explain PC bits, CRC-16, and EPC memory bank offsets
+[2026-12-30 23:03:37] [INFO] Mega-Dec30: docs(rfid-studio): document SGTIN-96 header byte 0x30 binary bit layout
