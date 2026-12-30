@@ -2441,3 +2441,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:52] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 rejects non-18-digit SSCC inputs
 [2026-12-30 23:03:53] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 rejects SSCC with invalid Mod-10 check digit
 [2026-12-30 23:03:53] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 rejects filter values outside 0..7
+[2026-12-30 23:03:53] [INFO] Mega-Dec30: test(rfid-studio): verify decode_sscc96 rejects non-0x31 header bytes
