@@ -2369,3 +2369,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:33] [INFO] Mega-Dec30: feat(rfid-studio): implement bit-exact SGTIN-96 EPC Gen2 encoder and decoder
 [2026-12-30 23:03:33] [INFO] Mega-Dec30: feat(rfid-studio): implement bit-exact SSCC-96 EPC Gen2 encoder and decoder
 [2026-12-30 23:03:33] [INFO] Mega-Dec30: feat(rfid-studio): implement Zebra RFID ZPL/PRN builder and validator
+[2026-12-30 23:03:34] [INFO] Mega-Dec30: feat(rfid-studio): add runnable SGTIN-96, SSCC-96, and RFID PRN CLI demo
