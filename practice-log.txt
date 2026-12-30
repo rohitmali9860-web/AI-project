@@ -2396,3 +2396,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add SGTIN-96 retail apparel hangtag encoding walkthrough
 [2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add SSCC-96 pallet shipping label encoding walkthrough
 [2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add troubleshooting matrix for EPC length and header mismatches
+[2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add troubleshooting matrix for PRN ^RS and ^RFW validation errors
