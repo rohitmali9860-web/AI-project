@@ -2389,3 +2389,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): explain GTIN-14 indicator digit placement inside item reference
 [2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): explain SSCC-18 extension digit placement inside serial reference
 [2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): document urn:epc:id pure-identity URI grammar
+[2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): document urn:epc:tag tag-encoding URI grammar
