@@ -2446,3 +2446,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:53] [INFO] Mega-Dec30: test(rfid-studio): verify decode_sscc96 rejects non-zero reserved tail bits
 [2026-12-30 23:03:54] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 pure_identity_uri preserves leading zeros
 [2026-12-30 23:03:54] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 tag_uri matches GS1 TDS formatting
+[2026-12-30 23:03:54] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl emits valid ^XA..^XZ framing
