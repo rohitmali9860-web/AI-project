@@ -2474,3 +2474,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:04:00] [INFO] Mega-Dec30: style(rfid-studio): verify PEP 8 formatting across partitions.py and sgtin96.py
 [2026-12-30 23:04:00] [INFO] Mega-Dec30: style(rfid-studio): verify PEP 8 formatting across sscc96.py and prn_validator.py
 [2026-12-30 23:04:01] [INFO] Mega-Dec30: style(rfid-studio): verify PEP 8 formatting across cli.py and test_rfid.py
+[2026-12-30 23:04:01] [INFO] Mega-Dec30: security(rfid-studio): reject malformed non-hex payloads before base-16 parsing
