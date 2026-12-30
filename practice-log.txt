@@ -2437,3 +2437,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:51] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 partition 4 (8-digit company prefix) bit packing
 [2026-12-30 23:03:52] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 partition 5 (7-digit company prefix) bit packing
 [2026-12-30 23:03:52] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 partition 6 (6-digit company prefix) bit packing
+[2026-12-30 23:03:52] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 trailing 24 reserved bits always encode as 000000
