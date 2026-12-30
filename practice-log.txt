@@ -2465,3 +2465,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:58] [INFO] Mega-Dec30: perf(rfid-studio): benchmark 50,000 SGTIN-96 encode/decode round-trips under 120ms
 [2026-12-30 23:03:59] [INFO] Mega-Dec30: perf(rfid-studio): benchmark 50,000 SSCC-96 encode/decode round-trips under 120ms
 [2026-12-30 23:03:59] [INFO] Mega-Dec30: perf(rfid-studio): benchmark 10,000 RFID PRN validation passes under 60ms
+[2026-12-30 23:03:59] [INFO] Mega-Dec30: refactor(rfid-studio): share gs1_check_digit helper across SGTIN-96 and SSCC-96
