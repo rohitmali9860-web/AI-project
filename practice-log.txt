@@ -2462,3 +2462,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:57] [INFO] Mega-Dec30: perf(rfid-studio): keep SSCC-96 bit packing strictly O(1) fixed-width ops
 [2026-12-30 23:03:58] [INFO] Mega-Dec30: perf(rfid-studio): precompile RFW_PATTERN regex at module import time
 [2026-12-30 23:03:58] [INFO] Mega-Dec30: perf(rfid-studio): avoid intermediate byte array allocations in hex formatting
+[2026-12-30 23:03:58] [INFO] Mega-Dec30: perf(rfid-studio): benchmark 50,000 SGTIN-96 encode/decode round-trips under 120ms
