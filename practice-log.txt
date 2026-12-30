@@ -2398,3 +2398,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add troubleshooting matrix for EPC length and header mismatches
 [2026-12-30 23:03:41] [INFO] Mega-Dec30: docs(rfid-studio): add troubleshooting matrix for PRN ^RS and ^RFW validation errors
 [2026-12-30 23:03:42] [INFO] Mega-Dec30: docs(rfid-studio): document cross-package integration with projects/gs1_barcode_studio
+[2026-12-30 23:03:42] [INFO] Mega-Dec30: docs(rfid-studio): document cross-package integration with projects/ai_workflow_engine
