@@ -2392,3 +2392,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:39] [INFO] Mega-Dec30: docs(rfid-studio): document urn:epc:tag tag-encoding URI grammar
 [2026-12-30 23:03:40] [INFO] Mega-Dec30: docs(rfid-studio): document Zebra ^RS8 RFID tag type and retry configuration
 [2026-12-30 23:03:40] [INFO] Mega-Dec30: docs(rfid-studio): document Zebra ^RFW,H hex write block parameters
+[2026-12-30 23:03:40] [INFO] Mega-Dec30: docs(rfid-studio): add Zebra ZT411 / ZT610 RFID calibration notes
