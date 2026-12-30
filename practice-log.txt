@@ -2409,3 +2409,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:44] [INFO] Mega-Dec30: types(rfid-studio): verify frozen dataclass immutability on SGTIN96 and SSCC96
 [2026-12-30 23:03:44] [INFO] Mega-Dec30: types(rfid-studio): verify Optional field contracts on PRNValidationReport
 [2026-12-30 23:03:44] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 0 (12-digit company prefix) bit packing
+[2026-12-30 23:03:44] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 1 (11-digit company prefix) bit packing
