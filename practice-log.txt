@@ -2448,3 +2448,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:54] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 tag_uri matches GS1 TDS formatting
 [2026-12-30 23:03:54] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl emits valid ^XA..^XZ framing
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl emits ^RS8 and ^RFW,H commands
+[2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl renders optional human-readable text field
