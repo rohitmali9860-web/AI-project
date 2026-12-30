@@ -2418,3 +2418,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:46] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 serial=0 minimum boundary round-trip
 [2026-12-30 23:03:46] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 serial=2^38-1 maximum boundary round-trip
 [2026-12-30 23:03:47] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects negative serial values
+[2026-12-30 23:03:47] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects serial overflow above 38 bits
