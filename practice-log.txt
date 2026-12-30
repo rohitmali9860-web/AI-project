@@ -2468,3 +2468,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:59] [INFO] Mega-Dec30: refactor(rfid-studio): share gs1_check_digit helper across SGTIN-96 and SSCC-96
 [2026-12-30 23:03:59] [INFO] Mega-Dec30: refactor(rfid-studio): unify partition lookup logic via partition_for_company_prefix_len
 [2026-12-30 23:03:59] [INFO] Mega-Dec30: refactor(rfid-studio): keep header constants centralized in partitions.py
+[2026-12-30 23:04:00] [INFO] Mega-Dec30: refactor(rfid-studio): keep MAX_SGTIN_SERIAL derived from (1 << 38) - 1
