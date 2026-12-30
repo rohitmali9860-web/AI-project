@@ -2423,3 +2423,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:47] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects filter values outside 0..7
 [2026-12-30 23:03:48] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects non-14-digit GTIN inputs
 [2026-12-30 23:03:48] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects GTIN with invalid check digit
+[2026-12-30 23:03:48] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 rejects unsupported company prefix lengths
