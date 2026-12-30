@@ -2412,3 +2412,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:44] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 1 (11-digit company prefix) bit packing
 [2026-12-30 23:03:45] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 2 (10-digit company prefix) bit packing
 [2026-12-30 23:03:45] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 3 (9-digit company prefix) bit packing
+[2026-12-30 23:03:45] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 partition 4 (8-digit company prefix) bit packing
