@@ -2450,3 +2450,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl emits ^RS8 and ^RFW,H commands
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify build_rfid_zpl renders optional human-readable text field
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn passes on generated SGTIN-96 ZPL
+[2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn passes on generated SSCC-96 ZPL
