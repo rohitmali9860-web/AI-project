@@ -2453,3 +2453,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn passes on generated SSCC-96 ZPL
 [2026-12-30 23:03:55] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn detects missing ^XA start tag
 [2026-12-30 23:03:56] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn detects missing ^XZ end tag
+[2026-12-30 23:03:56] [INFO] Mega-Dec30: test(rfid-studio): verify validate_rfid_prn detects missing ^RS setup command
