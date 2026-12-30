@@ -2430,3 +2430,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-30 23:03:49] [INFO] Mega-Dec30: test(rfid-studio): verify decode_sgtin96 rejects non-0x30 header bytes
 [2026-12-30 23:03:50] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 pure_identity_uri preserves leading zeros
 [2026-12-30 23:03:50] [INFO] Mega-Dec30: test(rfid-studio): verify SGTIN-96 tag_uri includes filter value prefix
+[2026-12-30 23:03:50] [INFO] Mega-Dec30: test(rfid-studio): verify SSCC-96 partition 0 (12-digit company prefix) bit packing
