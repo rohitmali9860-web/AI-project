@@ -2633,3 +2633,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(repo): keep all 4 studio packages cleanly namespaced under projects/
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(repo): maintain consistent __all__ public exports across all studios
 [2026-12-31 23:47:50] [INFO] Finale-2026: style(qc-hub): verify PEP 8 formatting across pipeline.py and batch_runner.py
+[2026-12-31 23:47:50] [INFO] Finale-2026: style(qc-hub): verify PEP 8 formatting across cli.py and test_hub.py
