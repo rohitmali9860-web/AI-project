@@ -2584,3 +2584,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 2 produces valid 24-char SGTIN-96 EPC hex
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 2 preserves custom company_prefix_len partitions 0..6
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 2 preserves custom EPC filter_value 0..7
+[2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 3 emits ^XA and ^XZ ZPL framing
