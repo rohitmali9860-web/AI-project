@@ -2637,3 +2637,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:51] [INFO] Finale-2026: style(docs): verify clean markdown tables in YEAR_IN_REVIEW_2026.md
 [2026-12-31 23:47:51] [INFO] Finale-2026: style(docs): verify clean markdown tables in PRACTICE_STATS.md
 [2026-12-31 23:47:51] [INFO] Finale-2026: security(qc-hub): validate GTIN check digits before rendering printer scripts
+[2026-12-31 23:47:51] [INFO] Finale-2026: security(qc-hub): validate RFID EPC hex framing before issuing ^RFW commands
