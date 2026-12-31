@@ -2574,3 +2574,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify strict PEP 484 type hints in batch_runner.py
 [2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify strict PEP 484 type hints in cli.py
 [2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify frozen dataclass immutability on SmartLabelJob
+[2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify ProductionAuditReport list default factories
