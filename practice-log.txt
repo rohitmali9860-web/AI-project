@@ -2631,3 +2631,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(qc-hub): aggregate GS1, ZPL, and PRN findings into unified report list
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(qc-hub): keep CLI demo self-contained with clean exit code contract
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(repo): keep all 4 studio packages cleanly namespaced under projects/
+[2026-12-31 23:47:50] [INFO] Finale-2026: refactor(repo): maintain consistent __all__ public exports across all studios
