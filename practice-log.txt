@@ -2535,3 +2535,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:30] [INFO] Finale-2026: feat(qc-hub): unify ai_workflow_engine, gs1_barcode_studio, and rfid_epc_studio into 4-stage DAG pipeline
 [2026-12-31 23:47:31] [INFO] Finale-2026: feat(qc-hub): add BatchSummary and high-throughput run_batch production runner
 [2026-12-31 23:47:31] [INFO] Finale-2026: feat(qc-hub): add runnable Smart Label + RFID production batch CLI
+[2026-12-31 23:47:31] [INFO] Finale-2026: refactor(qc-hub): expose public API in projects/label_qc_hub/__init__.py
