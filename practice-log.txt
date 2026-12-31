@@ -2625,3 +2625,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:49] [INFO] Finale-2026: perf(qc-hub): keep zero-dependency cold startup under 25ms
 [2026-12-31 23:47:49] [INFO] Finale-2026: perf(engine): verify O(V + E) topological overhead remains sub-millisecond
 [2026-12-31 23:47:49] [INFO] Finale-2026: perf(gs1-studio): verify O(n) check-digit throughput stays linear
+[2026-12-31 23:47:49] [INFO] Finale-2026: perf(rfid-studio): verify O(1) 96-bit EPC packing stays allocation-light
