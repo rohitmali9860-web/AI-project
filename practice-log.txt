@@ -2709,3 +2709,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:48:03] [INFO] Finale-2026: log(audit): confirm practice-log.txt UTF-8 encoding and chronological order
 [2026-12-31 23:48:03] [INFO] Finale-2026: log(audit): verify Day 071 entry registered in master README index
 [2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify all 4 CLI demos output clean ASCII logs on Windows
+[2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify ZPL ^XA..^XZ framing invariants across all label builders
