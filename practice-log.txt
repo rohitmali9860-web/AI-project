@@ -2548,3 +2548,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:33] [INFO] Finale-2026: docs(qc-hub): document combined ZPL II + RFID ^RS8/^RFW label layout
 [2026-12-31 23:47:33] [INFO] Finale-2026: docs(qc-hub): document SmartLabelJob dataclass input specification
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): document ProductionAuditReport schema and findings list
+[2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): document BatchSummary pass_rate and per-job telemetry
