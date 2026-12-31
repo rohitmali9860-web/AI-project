@@ -2556,3 +2556,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): explain upstream failure short-circuiting via WorkflowEngine
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): document zero-dependency deployment for factory floor stations
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add error recovery playbook for invalid GTIN check digits
+[2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add error recovery playbook for expired YYMMDD lot payloads
