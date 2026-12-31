@@ -2602,3 +2602,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:45] [INFO] Finale-2026: test(qc-hub): verify deterministic ZPL output across repeated identical runs
 [2026-12-31 23:47:45] [INFO] Finale-2026: test(qc-hub): verify stages_executed matches topological order of 4-node DAG
 [2026-12-31 23:47:45] [INFO] Finale-2026: test(engine): verify DAG topological sort regression suite passes
+[2026-12-31 23:47:45] [INFO] Finale-2026: test(engine): verify DAG cycle detection regression suite passes
