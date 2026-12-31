@@ -2579,3 +2579,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:39] [INFO] Finale-2026: types(repo): verify cross-package typing between workflow, GS1, and RFID modules
 [2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify EAN-13 input normalizes to 14-digit GTIN in stage 1
 [2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify UPC-A input normalizes to 14-digit GTIN in stage 1
+[2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify GTIN-8 input normalizes to 14-digit GTIN in stage 1
