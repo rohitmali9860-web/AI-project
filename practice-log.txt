@@ -2594,3 +2594,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:41] [INFO] Finale-2026: test(qc-hub): verify stage 4 runs RFID PRN decode audit cleanly
 [2026-12-31 23:47:41] [INFO] Finale-2026: test(qc-hub): verify invalid GTIN check digit fails stage 1 and skips downstream
 [2026-12-31 23:47:43] [INFO] Finale-2026: test(qc-hub): verify invalid YYMMDD expiry month 13 fails stage 1 cleanly
+[2026-12-31 23:47:44] [INFO] Finale-2026: test(qc-hub): verify negative RFID serial fails stage 2 and skips render/audit
