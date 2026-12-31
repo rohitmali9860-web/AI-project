@@ -2629,3 +2629,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:49] [INFO] Finale-2026: refactor(qc-hub): separate build_smart_label_zpl pure formatter from DAG stages
 [2026-12-31 23:47:49] [INFO] Finale-2026: refactor(qc-hub): keep SmartLabelJob immutable for safe batch replay
 [2026-12-31 23:47:50] [INFO] Finale-2026: refactor(qc-hub): aggregate GS1, ZPL, and PRN findings into unified report list
+[2026-12-31 23:47:50] [INFO] Finale-2026: refactor(qc-hub): keep CLI demo self-contained with clean exit code contract
