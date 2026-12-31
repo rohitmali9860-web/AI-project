@@ -2577,3 +2577,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify ProductionAuditReport list default factories
 [2026-12-31 23:47:38] [INFO] Finale-2026: types(qc-hub): verify BatchSummary float pass_rate contract
 [2026-12-31 23:47:39] [INFO] Finale-2026: types(repo): verify cross-package typing between workflow, GS1, and RFID modules
+[2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify EAN-13 input normalizes to 14-digit GTIN in stage 1
