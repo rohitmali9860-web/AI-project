@@ -2587,3 +2587,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 3 emits ^XA and ^XZ ZPL framing
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 3 emits ^RS8 RFID setup and ^RFW,H write payload
 [2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 3 emits ^BCN GS1-128 barcode field
+[2026-12-31 23:47:41] [INFO] Finale-2026: test(qc-hub): verify stage 3 emits ^BXN GS1 DataMatrix field
