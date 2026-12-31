@@ -2598,3 +2598,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:44] [INFO] Finale-2026: test(qc-hub): verify batch_runner handles empty job iterable with 0.0 pass_rate
 [2026-12-31 23:47:44] [INFO] Finale-2026: test(qc-hub): verify batch_runner handles 100% passing production lot
 [2026-12-31 23:47:44] [INFO] Finale-2026: test(qc-hub): verify batch_runner isolates single failed job inside mixed batch
+[2026-12-31 23:47:44] [INFO] Finale-2026: test(qc-hub): verify batch_runner preserves input ordering of ProductionAuditReports
