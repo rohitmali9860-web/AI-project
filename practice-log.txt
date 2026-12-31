@@ -2581,3 +2581,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify UPC-A input normalizes to 14-digit GTIN in stage 1
 [2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify GTIN-8 input normalizes to 14-digit GTIN in stage 1
 [2026-12-31 23:47:39] [INFO] Finale-2026: test(qc-hub): verify GTIN-14 input passes through stage 1 unchanged
+[2026-12-31 23:47:40] [INFO] Finale-2026: test(qc-hub): verify stage 2 produces valid 24-char SGTIN-96 EPC hex
