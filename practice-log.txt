@@ -2558,3 +2558,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add error recovery playbook for invalid GTIN check digits
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add error recovery playbook for expired YYMMDD lot payloads
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add error recovery playbook for out-of-range RFID serials
+[2026-12-31 23:47:36] [INFO] Finale-2026: docs(qc-hub): document thread-safe batch execution roadmap for 2027
