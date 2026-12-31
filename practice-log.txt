@@ -2606,3 +2606,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:45] [INFO] Finale-2026: test(engine): verify RetryPolicy exponential backoff regression suite passes
 [2026-12-31 23:47:45] [INFO] Finale-2026: test(engine): verify CircuitBreaker open/recovery regression suite passes
 [2026-12-31 23:47:46] [INFO] Finale-2026: test(engine): verify ResultCache TTL expiration regression suite passes
+[2026-12-31 23:47:46] [INFO] Finale-2026: test(engine): verify EventBus pub/sub wildcard regression suite passes
