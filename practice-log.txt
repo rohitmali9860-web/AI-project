@@ -2711,3 +2711,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify all 4 CLI demos output clean ASCII logs on Windows
 [2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify ZPL ^XA..^XZ framing invariants across all label builders
 [2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify GS1 Mod-10 check-digit parity across studios
+[2026-12-31 23:48:04] [INFO] Finale-2026: log(audit): verify EPC Gen2 96-bit hex alignment across encoders
