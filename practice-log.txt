@@ -2639,3 +2639,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:51] [INFO] Finale-2026: security(qc-hub): validate GTIN check digits before rendering printer scripts
 [2026-12-31 23:47:51] [INFO] Finale-2026: security(qc-hub): validate RFID EPC hex framing before issuing ^RFW commands
 [2026-12-31 23:47:51] [INFO] Finale-2026: security(qc-hub): ensure failed upstream stages never emit partial ZPL output
+[2026-12-31 23:47:51] [INFO] Finale-2026: security(repo): maintain zero third-party dependency supply-chain surface
