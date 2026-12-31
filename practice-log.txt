@@ -2550,3 +2550,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): document ProductionAuditReport schema and findings list
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): document BatchSummary pass_rate and per-job telemetry
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): add thermal transfer smart-label printer verification checklist
+[2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): add retail apparel SGTIN-96 + GS1-128 dual-label example
