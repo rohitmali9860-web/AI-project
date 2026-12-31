@@ -2613,3 +2613,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:47] [INFO] Finale-2026: test(gs1-studio): verify HRI parser round-trip regression suite passes
 [2026-12-31 23:47:47] [INFO] Finale-2026: test(gs1-studio): verify raw FNC1/GS parser regression suite passes
 [2026-12-31 23:47:47] [INFO] Finale-2026: test(gs1-studio): verify ZPLBuilder and audit_zpl_label regression suite passes
+[2026-12-31 23:47:47] [INFO] Finale-2026: test(rfid-studio): verify SGTIN-96 all-partition round-trip regression passes
