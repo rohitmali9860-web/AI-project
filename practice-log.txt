@@ -2553,3 +2553,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.. Will
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): add retail apparel SGTIN-96 + GS1-128 dual-label example
 [2026-12-31 23:47:34] [INFO] Finale-2026: docs(qc-hub): add pharmaceutical serialization GS1 DataMatrix + RFID example
 [2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): add warehouse pallet dual-audit workflow diagram
+[2026-12-31 23:47:35] [INFO] Finale-2026: docs(qc-hub): explain upstream failure short-circuiting via WorkflowEngine
