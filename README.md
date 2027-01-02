@@ -125,3 +125,4 @@ Or double-click `run_daily.bat`.
 | [Day 069](day069/) | 2026-12-28 | File & Data Handling | Atomic Safe File Writer & Backup Manager | 🟡 Scaffolded |
 | [Day 070](day070/) | 2026-12-30 | Algorithms & Data Structures | LRU (Least Recently Used) Cache Implementation | 🟡 Scaffolded |
 | [Day 071](day071/) | 2026-12-31 | GS1 / Barcode Utilities | Code 128 Modulo-103 Checksum Calculator | 🟡 Scaffolded |
+| [Day 072](day072/) | 2027-01-02 | Algorithms & Data Structures | Trie (Prefix Tree) for Fast Autocomplete | 🟡 Scaffolded |
